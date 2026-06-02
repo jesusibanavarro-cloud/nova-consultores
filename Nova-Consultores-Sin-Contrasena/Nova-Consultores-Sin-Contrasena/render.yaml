@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: nova-consultores
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: UPLOAD_DIR
+        value: /opt/render/project/src/uploads

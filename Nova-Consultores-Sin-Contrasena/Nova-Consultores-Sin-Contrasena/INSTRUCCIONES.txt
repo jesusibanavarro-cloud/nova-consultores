@@ -1,0 +1,20 @@
+INSTRUCCIONES - NOVA CONSULTORES
+
+1. Para ejecutar la página localmente:
+   npm install
+   npm start
+
+2. Abra http://localhost:3000 en el navegador.
+
+3. El apartado Documentos permite subir archivos PDF, DOC y DOCX.
+
+4. Para subir o borrar documentos ya no se necesita contraseña.
+
+5. Para publicar en Render:
+   - Build Command: npm install
+   - Start Command: npm start
+
+6. Si desea conservar documentos después de reinicios en Render,
+   agregue un Disk y configure UPLOAD_DIR con la ruta de ese disco.
+
+7. La página fue aligerada quitando el video de fondo y recursos originales no usados.

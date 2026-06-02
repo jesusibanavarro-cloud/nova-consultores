@@ -1,0 +1,111 @@
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Documentos de Nova Consultores disponibles para consulta y descarga.">
+  <meta name="keywords" content="documentos, pdf, word, nova consultores">
+  <meta name="author" content="Nova Consultores">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto:400,700" rel="stylesheet">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/main.css">
+  <title>Documentos | Nova Consultores</title>
+</head>
+
+<body id="top" class="inicio-page nova-inner-page">
+  <header role="banner" class="site-header">
+    <div class="nav-wrap">
+      <div class="logo">
+        <a href="index.html" title="Nova Consultores logo"><img src="images/frivizn-logo.png" alt="Nova Consultores logo"></a>
+      </div>
+      <nav id="myTopnav" class="topnav" role="navigation">
+        <a href="index.html" title="Inicio" class="">Inicio</a>
+        <a href="about.html" title="Nosotros" class="">Nosotros</a>
+        <a href="services.html" title="Servicios" class="">Servicios</a>
+        <a href="documentos.html" title="Documentos" class="active">Documentos</a>
+        <a href="contact.html" title="Contacto" class="">Contacto</a>
+      </nav>
+    </div>
+    <div class="bars"><i class="fas fa-bars"></i></div>
+  </header>
+
+  <main role="main">
+    <section class="nova-page-hero nova-documents-hero">
+      <div class="nova-hero-bg" aria-hidden="true"></div>
+      <div class="nova-hero-overlay"></div>
+      <div class="nova-page-hero-content">
+        <p class="nova-eyebrow">Centro de documentos</p>
+        <h1>Archivos útiles para clientes</h1>
+        <p>Suba, consulte y elimine documentos PDF o Word desde un apartado sencillo.</p>
+      </div>
+    </section>
+
+    <section class="nova-documents-section">
+      <div class="content-wrap nova-documents-grid">
+        <form class="nova-document-form" id="documentForm">
+          <p class="nova-section-label">Administración</p>
+          <h2>Agregar documento</h2>
+          <label for="documentFile">Archivo PDF o Word</label>
+          <input type="file" id="documentFile" name="document" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+
+          <button type="submit" class="nova-btn nova-btn-primary">Subir documento</button>
+          <p class="nova-form-note">La subida de documentos está abierta: no requiere contraseña.</p>
+          <p class="nova-status" id="documentStatus" role="status"></p>
+        </form>
+
+        <div class="nova-document-list-wrap">
+          <p class="nova-section-label">Archivos</p>
+          <h2>Documentos disponibles</h2>
+          <div class="nova-document-list" id="documentList">
+            <p>Cargando documentos...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="nova-footer">
+    <div class="content-wrap">
+      <div class="box">
+        <h3>Contacto</h3>
+        <p>&copy; 2026 Nova Consultores</p>
+        <p>San José, Costa Rica<br>
+          Tel: +506 8888-8888<br>
+          Email: contacto@novaconsultores.com</p>
+      </div>
+      <div class="box">
+        <h3>Enlaces</h3>
+        <p><a href="index.html">Inicio</a></p>
+        <p><a href="about.html">Nosotros</a></p>
+        <p><a href="services.html">Servicios</a></p>
+        <p><a href="documentos.html">Documentos</a></p>
+        <p><a href="contact.html">Contacto</a></p>
+      </div>
+      <div class="box">
+        <h3>Servicios</h3>
+        <p><a href="services.html#accounting">Contabilidad</a></p>
+        <p><a href="services.html#taxation">Impuestos</a></p>
+        <p><a href="services.html#payroll">Planillas</a></p>
+        <p><a href="services.html#advisory">Asesoría</a></p>
+      </div>
+      <div class="box social-media">
+        <h3>Redes sociales</h3>
+        <p><a href="https://linkedin.com"><i class="fab fa-linkedin-in"></i><span class="social-media-name linkedin">LinkedIn</span></a></p>
+        <p><a href="https://facebook.com"><i class="fab fa-facebook-f"></i><span class="social-media-name facebook">Facebook</span></a></p>
+        <p><a href="https://instagram.com"><i class="fab fa-instagram"></i><span class="social-media-name instagram">Instagram</span></a></p>
+      </div>
+      <a href="#top" class="btn"><i class="fas fa-chevron-circle-up"></i></a>
+      <p class="credit">Copyright &copy; 2026 Nova Consultores | Todos los derechos reservados</p>
+      <hr>
+    </div>
+  </footer>
+
+  <script src="js/plugins.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/documentos.js"></script>
+</body>
+
+</html>
